@@ -11,4 +11,4 @@
 
 ## Bolinha do WhatsApp no topo
 - [x] Centralizar o ícone dentro da bolinha do cabeçalho em telas de celular.
-- [ ] Conferir o alinhamento no computador e no celular.
+- [x] Conferir o alinhamento no computador e no celular.
