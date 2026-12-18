@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import { ArrowRight, ArrowUpRight, Check, CheckCheck, ChevronLeft, Code2, Globe, Mail, MapPin, MessageSquare, MoreVertical, Pause, Play, Signal, Sparkles, Video, Phone, X } from "lucide-react";
 import setup from "@/assets/programming-illustration.asset.json";
 import portrait from "@/assets/vitoria.asset.json";
+import { whatsappUrl } from "@/lib/whatsapp";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
@@ -47,8 +48,6 @@ function PhoneDemo() {
     <div className="demo-caption"><span>Demonstração de atendimento com IA</span>{ready && <button type="button" aria-label={paused ? "Retomar animação" : "Pausar animação"} onClick={() => setPaused(!paused)}>{paused ? <Play size={12}/> : <Pause size={12}/>}</button>}</div>
   </div>;
 }
-
-const whatsappUrl = "https://wa.me/5519982475684";
 
 function Home() {
   return <>
