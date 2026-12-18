@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep this presentation website as a single TanStack Start index route with section anchors; the requested experience is one continuous landing page.
+- Keep palette, typography and motion in semantic CSS tokens in src/styles.css so the visual identity stays consistent.
+- Contact destinations must use owner-supplied details; never invent contact information.
