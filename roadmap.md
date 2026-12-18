@@ -8,3 +8,7 @@
 ## Ajuste do fundo
 - [x] Criar e aplicar uma ilustração tecnológica limpa no lugar da foto do setup.
 - [x] Conferir visibilidade e leitura no computador e celular.
+
+## Bolinha do WhatsApp no topo
+- [x] Centralizar o ícone dentro da bolinha do cabeçalho em telas de celular.
+- [ ] Conferir o alinhamento no computador e no celular.

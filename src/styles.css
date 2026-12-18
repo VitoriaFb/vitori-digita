@@ -195,9 +195,8 @@ h3 { font-size: 16px; font-weight: 500; margin: 0; line-height: 1.4; letter-spac
   .site-header { height: 76px; }
   .wordmark { font-size: 19px; }
   .header-inner nav { gap: 16px; font-size: 11px; }
-  .button-small { width: 43px; padding: 0; }
+  .button-small { width: 43px; padding: 0; gap: 0; }
   .button-small span { display: none; }
-  .button-small::after { content: ""; }
   h1 { font-size: 40px; line-height: 1.18; letter-spacing: -1.5px; }
   .hero-content { padding-top: 45px; }
   .hero-copy > p { font-size: 14px; }
